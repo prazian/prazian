@@ -25,7 +25,6 @@ Tech hobbies:
 Gibberish ad:
 ---
 2025: Ranked #1 most active GitHub users in AM!  
-[![committers.top badge](https://user-badge.committers.top/armenia_public/prazian.svg)](https://user-badge.committers.top/armenia_public/prazian)  
 PS: Those of you who know, you know...
 
 Okay, who am I?
